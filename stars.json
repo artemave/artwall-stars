@@ -350,5 +350,37 @@
     "date": "1884",
     "image": "John Singer Sargent - Edith, Lady Playfair (Edith Russell) - 33.530 - Museum of Fine Arts.jpg",
     "url": "https://en.wikipedia.org/wiki/John_Singer_Sargent"
+  },
+  {
+    "key": "Q20188791",
+    "artist": "Alfred Sisley",
+    "title": "Meadow",
+    "date": "1875",
+    "image": "Meadow, Alfred Sisley, 1875.jpg",
+    "url": "https://en.wikipedia.org/wiki/The_Meadow_(painting)"
+  },
+  {
+    "key": "Q43223356",
+    "artist": "Jeanna \u00c5kerman",
+    "title": "Rosendal from the southeast",
+    "date": "",
+    "image": "Rosendal fr\u00e5n sydost (Jeanna Elisabeth \u00c5kerman) - Nationalmuseum - 113377.tif",
+    "url": "https://www.wikidata.org/wiki/Q43223356"
+  },
+  {
+    "key": "Q20540837",
+    "artist": "John Constable",
+    "title": "Stour Valley and Dedham Church",
+    "date": "1814",
+    "image": "John Constable Stour Valley and Dedham Church.jpg",
+    "url": "https://en.wikipedia.org/wiki/Stour_Valley_and_Dedham_Church"
+  },
+  {
+    "key": "Q17319819",
+    "artist": "Jan van Goyen",
+    "title": "Landscape with Two Oaks",
+    "date": "1641",
+    "image": "Landschap met twee eiken Rijksmuseum SK-A-123.jpeg",
+    "url": "https://en.wikipedia.org/wiki/Jan_van_Goyen"
   }
 ]
